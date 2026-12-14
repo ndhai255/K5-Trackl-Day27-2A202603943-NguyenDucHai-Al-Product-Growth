@@ -114,6 +114,6 @@ Giờ tính từ lúc bắt đầu buổi. Giảng viên có thể xê dịch t�
 
 <!-- Viết ở Trạm 5, sau khi đã tô màu dashboard. Mỗi dòng một câu, có số. -->
 
-- Đèn bật trước: <!-- Điền: id và tên chỉ số, đang bao nhiêu, màu gì (XANH / VÀNG / ĐỎ / XÁM) -->
-- Luật chạy đầu tiên: <!-- Điền: "Luật N", vì số nào trong Khối 2 vượt ngưỡng nào -->
-- Tôi sẽ KHÔNG: <!-- Điền: việc bạn sẽ không làm dù đèn đỏ (vế KHÔNG THÌ của luật đó) -->
+- Đèn bật trước: L1_ttfv · Thời gian tới giá trị đầu (TTFV) · hiện 34 ngày (giả định) · ĐỎ
+- Luật chạy đầu tiên: Luật 1, vì TTFV giả định 34 ngày vượt ngưỡng đỏ > 30 ngày trên 12 văn phòng mới cùng đợt ký (≥ 3), đủ điều kiện chạy ngay trong tháng đầu.
+- Tôi sẽ KHÔNG: ký thêm hợp đồng mới để chạy doanh số khi đội triển khai đang quá tải (vế KHÔNG THÌ của Luật 1).
